@@ -69,11 +69,12 @@ const { Modal } = require('discord-interaction-components');
 let m = new Modal('Modal Title', 'modal_1')
             .addShortInput({
                 label: 'Short Input',
-                custom_id: 'short_input_1'
+                custom_id: 'short_input_1',
             })
             .addLongInput({
-                label: 'Short Input',
-                custom_id: 'short_input_1'
+                label: 'Long Input',
+                custom_id: 'long_input_1',
+                required: true,
             });
 
 console.log(m);
