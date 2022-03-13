@@ -1,5 +1,3 @@
-# Modal
-
 You can respond to an interaction with a `Modal` with text inputs.
 
 ## Creating a modal:
