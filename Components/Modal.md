@@ -11,7 +11,10 @@ You can create `Modal` by typing `new Modal()`. This takes 2 parameters:
 const { Modal } = require('discord-interaction-components');
 
 // Create a new modal with no components
-let m = new Modal('Modal Title', 'modal_1');
+let m = new Modal({
+            title: 'Modal',
+            custom_id: 'modal_1',
+        });
 
 console.log(m);
 // {
@@ -34,7 +37,10 @@ You can add a `TextInput` by using the `addShortInput` or `addLongInput` methods
 const { Modal } = require('discord-interaction-components');
 
 // Create a new modal with no components
-let m = new Modal('Modal Title', 'modal_1');
+let m = new Modal({
+            title: 'Modal',
+            custom_id: 'modal_1',
+        });
 
 // Add a short input to the modal
 m.addShortInput({
@@ -66,16 +72,19 @@ console.log(m);
 ```js
 const { Modal } = require('discord-interaction-components');
 
-let m = new Modal('Modal Title', 'modal_1')
-            .addShortInput({
-                label: 'Short Input',
-                custom_id: 'short_input_1',
-            })
-            .addLongInput({
-                label: 'Long Input',
-                custom_id: 'long_input_1',
-                required: true,
-            });
+let m = new Modal({
+            title: 'Modal',
+            custom_id: 'modal_1',
+        })
+        .addShortInput({
+            label: 'Short Input',
+            custom_id: 'short_input_1',
+        })
+        .addLongInput({
+            label: 'Long Input',
+            custom_id: 'long_input_1',
+            required: true,
+        });
 
 console.log(m);
 // {
