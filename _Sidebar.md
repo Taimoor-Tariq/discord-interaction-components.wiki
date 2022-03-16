@@ -1,6 +1,6 @@
 ### Examples
-- [With discord.js](#)
-- [With Interaction Endpoints](#)
+- [With discord.js](https://github.com/Taimoor-Tariq/discord-interaction-components/wiki/With-discord.js)
+- [With Interaction Endpoints](https://github.com/Taimoor-Tariq/discord-interaction-components/wiki/With-Interaction-Endpoint)
 
 ### Modals
 - [Creating a Modal](https://github.com/Taimoor-Tariq/discord-interaction-components/wiki/Modal#creating-a-modal)
